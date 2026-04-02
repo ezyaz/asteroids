@@ -56,7 +56,7 @@ def main():
             for shot in shots:
                 if asteroid.collides_with(shot):
                     log_event("asteroid_shot")
-                    asteroid.kill()
+                    asteroid.split()
                     shot.kill()
 
         for draw in drawable:
@@ -64,7 +64,7 @@ def main():
         pygame.display.flip()
 
         dt = clock.tick(60) / 1000
-        print(dt)
+        # print(dt)
 
 if __name__ == "__main__":
     main()
